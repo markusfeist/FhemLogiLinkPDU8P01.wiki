@@ -18,7 +18,7 @@ Die Antwort zum Portstatus ist:
 
 * Port 1,2,3,4,5,6,7,8 an:  
 `a7 42 06 08 e2 00 00 04 26 1f ff 05`  
-`a7 42 06 <Länge: 08> e2=226V 00 00 04=0.4A 26=38°C (Serverschrank) 1f=31% Luftfeuchte e3=Port 1111 1111`
+`a7 42 06 <Länge: 08> e2=226V 00 00 04=0.4A 26=38°C (Serverschrank) 1f=31% Luftfeuchte ff=Port 1111 1111`
 
 Die Steuerung erfolgt dann mit einer 7 Byte Nachricht direkt an die IP der PDU und Port 51230, z.B.
 
